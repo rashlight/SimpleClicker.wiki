@@ -1,0 +1,3 @@
+Welcome to the SimpleClicker wiki!
+This documents how to use the program, and some developer notes.
+Stay tuned...
