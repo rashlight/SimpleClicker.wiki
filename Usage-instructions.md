@@ -1,0 +1,1 @@
+This is the how-to-use page for SimpleClicker. If you're a new user, I recommends clicking in "Quick Start" for a brief explaination on how this works. Have fun exploring!
